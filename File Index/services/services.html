@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../images/logo/logo.png" type="image/png" />
+    <title>Services - PT GABE JAI PRO</title>
+
+    <link rel="stylesheet" href="services.css" />
+
+    <link rel="stylesheet" href="../chat-wa.css" />
+    <link rel="stylesheet" href="../kpr-calculator.css" />
+    <link rel="stylesheet" href="../loader.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <img
+          src="../images/logo/logo.png"
+          alt="Logo PT GABE JAI PRO"
+          class="logo"
+        />
+        PT GABE JAI PRO
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about/About.html">About</a></li>
+        <li>
+          <a
+            href="../services/services.html"
+            class="active"
+            style="color: #ffb703"
+            >Services</a
+          >
+        </li>
+        <li><a href="../properties/properties.html">Properties</a></li>
+        <li><a href="../blog/blog.html">Blog</a></li>
+        <li><a href="../contact/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="services-hero">
+        <img src="../images/services.png" alt="Services Hero" class="hero-bg" />
+
+        <div class="hero-header-text">
+          <h1> Services</h1>
+          <p class="breadcrumb">Home &gt; Services</p>
+        </div>
+      </section>
+
+      <div class="services-container">
+        <section class="hero-content">
+          <div class="hero-card">
+            <h1>Wujudkan Hunian Impian Untuk Masa Depan</h1>
+            <p class="lead">
+               PT Gabe Jai Pro adalah perusahaan agen properti terpercaya dan terdepandi indonesia yang menyediakan solusi properti terbaik dengan mengedepankan 
+               integritas, kepuasan pelanggan, dan inovasi  dalam setiap layanan
+            </p>
+
+            <div class="cta-buttons">
+              <a class="btn" href="https://wa.me/62887437183494">Konsultasi Gratis</a>
+              <a class="btn alt" href="#services-list">Lihat Layanan</a>
+            </div>
+
+            <div class="services-grid" id="services-list">
+              <article class="service-item">
+                <div class="icon">🏷️</div>
+                <div class="service-text">
+                  <h3>Listing & Pemasaran</h3>
+                  <p>
+                    Foto profesional, tur virtual 3D, pemasangan di portal
+                    properti & iklan target.
+                  </p>
+                </div>
+              </article>
+
+              <article class="service-item">
+                <div class="icon">🤝</div>
+                <div class="service-text">
+                  <h3>Negosiasi & Penjualan</h3>
+                  <p>
+                    Perwakilan negosiasi untuk dapatkan harga terbaik dan proses
+                    balik nama dokumen.
+                  </p>
+                </div>
+              </article>
+
+              <article class="service-item">
+                <div class="icon">🏢</div>
+                <div class="service-text">
+                  <h3>Manajemen Properti</h3>
+                  <p>
+                    Pelayanan sewa, pemeliharaan, pemungutan sewa dan laporan
+                    keuangan bulanan.
+                  </p>
+                </div>
+              </article>
+
+              <article class="service-item">
+                <div class="icon">📊</div>
+                <div class="service-text">
+                  <h3>Penilaian & Konsultasi</h3>
+                  <p>
+                    Estimasi nilai pasar, analisis lokasi, dan strategi
+                    investasi properti.
+                  </p>
+                </div>
+              </article>
+
+              <article class="service-item">
+                <div class="icon">📝</div>
+                <div class="service-text">
+                  <h3>Legal & Dokumen</h3>
+                  <p>
+                    Pendampingan legal, cek sertifikat, AJB, balik nama, dan
+                    pengurusan pajak.
+                  </p>
+                </div>
+              </article>
+
+              <article class="service-item">
+                <div class="icon">💼</div>
+                <div class="service-text">
+                  <h3>Investor Services</h3>
+                  <p>
+                    Penawaran portofolio, due diligence, dan manajemen transaksi
+                    untuk investor.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <aside class="contact-aside" id="contact-form-area">
+            <div class="contact-form-box">
+              <h3>Form Permintaan</h3>
+              <form
+                id="penawaranForm"
+                action="https://formspree.io/f/xnjbrawg"
+                method="POST"
+              >
+                <div class="form-group">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Nama lengkap"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="kota"
+                    name="kota"
+                    placeholder="kota"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input type="tel" name="phone" placeholder="Nomor telepon" />
+                </div>
+                <div class="form-group">
+                  <select name="service">
+                    <option value="Rumah Subsidi">Rumah Subsidi</option>
+                    <option value="Rumah Komersil">Rumah Komersil</option>
+                    <option value="Kavling">Kavling</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <textarea
+                    name="message"
+                    rows="4"
+                    placeholder="Isi Message"
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn full-width" type="submit">Kirim</button>
+                  <button
+                    class="btn alt full-width"
+                    type="button"
+                    id="resetBtn"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </form>
+            </div>
+          </aside>
+        </section>
+
+        <section class="process" aria-label="Proses kami">
+          <div class="step">
+            <div class="step-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <strong>Konsultasi</strong>
+            <span>Analisis kebutuhan & penilaian awal</span>
+          </div>
+          <div class="step">
+            <div class="step-icon">
+              <i class="fas fa-camera"></i>
+            </div>
+            <strong>Pemasaran</strong>
+            <span>Listing, foto, tur virtual</span>
+          </div>
+          <div class="step">
+            <div class="step-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <strong>Negosiasi</strong>
+            <span>Menjembatani pemilik & pembeli</span>
+          </div>
+          <div class="step">
+            <div class="step-icon">
+              <i class="fas fa-file-signature"></i>
+            </div>
+            <strong>Penandatanganan</strong>
+            <span>Pendampingan legal & serah terima</span>
+          </div>
+        </section>
+
+        <section class="testimonials">
+          <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p class="testimonial-text">
+              Laku 2 minggu setelah difoto profesional — proses cepat dan
+              komunikasinya jelas.
+            </p>
+            <div class="testimonial-footer">
+              <img
+                src="../images/Novi.jpg"
+                alt="Foto Novi"
+                class="testimonial-photo"
+              />
+              <div class="testimonial-info">
+                <h3 class="testimonial-name">Novi</h3>
+                <span class="testimonial-role">Manager</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p class="testimonial-text">
+              Laporan investasi dan rekomendasinya membantu saya menambah
+              portofolio properti komersial.
+            </p>
+            <div class="testimonial-footer">
+              <img
+                src="../images/client-3.jpg"
+                alt="Foto Achmad"
+                class="testimonial-photo"
+              />
+              <div class="testimonial-info">
+                <h3 class="testimonial-name">Achmad</h3>
+                <span class="testimonial-role">Supervisor</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="cta-box">
+          <div class="cta-text">
+            <h3>Jangan lewatkan kesempatan punya rumah subsidi!</h3>
+            <p>
+              Unit terbatas, segera temukan rumah subsidi yang tepat untuk Anda dan keluarga
+            </p>
+          </div>
+          <div class="cta-action">
+            <a class="btn large" href="https://wa.me/62887437183494"
+              >Miliki Rumah</a
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+    
+        <!-- LEFT -->
+        <div class="footer-col footer-left">
+          <h2 class="footer-brand">PT GABE JAI PRO</h2>
+          <p class="company-desc">
+            Wujudkan Hunian Impian Untuk Masa Depan
+          </p>
+    
+          <div class="contact-info">
+    
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>
+                Perumahan Permata Biru Blok D10 No.10<br>
+                Sukarame Baru, Bandar Lampung<br>
+                Lampung 35131
+              </span>
+            </div>
+    
+            <div class="contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/62811725545" target="_blank">
+                +62 811-725-545
+              </a>
+            </div>
+    
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:gabejaipro@gmail.com">
+                gabejaipro@gmail.com
+              </a>
+            </div>
+    
+          </div>
+        </div>
+    
+        <!-- MIDDLE -->
+        <div class="footer-col footer-middle">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about/About.html">About Us</a></li>
+            <li><a href="../services/services.html">Our Services</a></li>
+            <li><a href="../properties/properties.html">Properties</a></li>
+            <li><a href="../blog/blog.html">Latest Blog</a></li>
+            <li><a href="../contact/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+    
+        <!-- RIGHT -->
+        <div class="footer-col footer-right">
+          <h3>Follow Us</h3>
+    
+          <div class="social-links">
+            <a href="https://www.facebook.com/pt.gabejaipro" target="_blank">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+    
+            <a href="https://www.instagram.com/pt.gabejaipro" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+    
+          <div class="legal-links">
+            <h3>Legal</h3>
+            <p><a href="../Legal/PrivacyPolicy.html">Privacy Policy</a></p>
+            <p><a href="../Legal/Term-Conditions.html">Terms & Conditions</a></p>
+          </div>
+        </div>
+    
+      </div>
+    
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 <strong>PT GABE JAI PRO</strong>. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const form = document.getElementById("penawaranForm");
+      const resetBtn = document.getElementById("resetBtn");
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const formData = new FormData(form);
+        try {
+          const response = await fetch(form.action, {
+            method: form.method,
+            body: formData,
+            headers: { Accept: "application/json" },
+          });
+          if (response.ok) {
+            alert("Terima kasih! Data Anda sudah terkirim.");
+            form.reset();
+          } else {
+            alert("Terjadi kesalahan, coba lagi.");
+          }
+        } catch (error) {
+          alert("Gagal mengirim, periksa koneksi internet.");
+        }
+      });
+      resetBtn.addEventListener("click", function () {
+        form.reset();
+        alert("Form berhasil dikosongkan!");
+      });
+    </script>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const navMenu = document.querySelector(".nav-menu");
+
+      navToggle.addEventListener("click", function () {
+        navMenu.classList.toggle("open");
+        this.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-menu a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          navMenu.classList.remove("open");
+          navToggle.classList.remove("active");
+        });
+      });
+    </script>
+
+    <script src="../chat-wa-loader.js"></script>
+    <script src="../kpr-calculator.js"></script>
+  </body>
+</html>
